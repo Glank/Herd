@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://kouf8uaodvl6"]
+
+[ext_resource type="Texture2D" uid="uid://cfvkmvspuulcp" path="res://sprites/sheep.png" id="1_h84kf"]
+[ext_resource type="Script" uid="uid://di7i5ycvmfm2" path="res://scripts/sheep.gd" id="1_wkwx1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wuy0a"]
+radius = 14.0
+height = 58.0
+
+[node name="Sheep" type="CharacterBody2D" unique_id=1842518739]
+motion_mode = 1
+script = ExtResource("1_wkwx1")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1379845910]
+rotation = 1.5707964
+texture = ExtResource("1_h84kf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1305197114]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_wuy0a")
